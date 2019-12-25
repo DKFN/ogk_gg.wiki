@@ -24,8 +24,3 @@ Onset are divided in two Client and server, in fact all event have an category (
 ![](https://i.imgur.com/9h02z3h.png)
 
 _Only Restricted to server side_
-
-### GetPlayerName
-![](https://i.imgur.com/Qzj7OCe.png)
-
-_Avaible on Client and Server side_
